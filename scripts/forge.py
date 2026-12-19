@@ -7,6 +7,7 @@ import httpx
 GREEN, RED, RESET = "\033[0;32m", "\033[0;31m", "\033[0m"
 
 deps = [
+    "cupy",
     "fastparquet",
     "h5py",
     "matplotlib",
@@ -19,9 +20,8 @@ deps = [
     "python-duckdb",
     "pywin32",  # jupyter ecosystem
     "rasterio",
-    "rioxarray",
-    "scikit-learn",
     "scikit-image",
+    "scikit-learn",
     "scipy",
     "shapely",
     "tsdownsample",

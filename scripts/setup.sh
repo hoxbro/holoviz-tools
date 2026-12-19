@@ -8,7 +8,7 @@ PACKAGES=(panel holoviews hvplot param datashader geoviews)
 CUDA_PACKAGES=(cupy)
 UNIX_PACKAGES=(memray)
 ALL_PACKAGES=(
-    python=3.14 nomkl python-gil
+    python=3.15 nomkl python-gil
 
     # Visualization
     bokeh plotly matplotlib-base seaborn-base altair
@@ -18,7 +18,7 @@ ALL_PACKAGES=(
 
     # DataFrame
     pandas polars narwhals
-    pyarrow python-duckdb
+    pyarrow nanoarrow python-duckdb
     dask-core distributed
 
     # Data loading
@@ -38,7 +38,7 @@ ALL_PACKAGES=(
 
     # Dev Tools
     nodejs debugpy esbuild
-    pyinstrument snakeviz psutil py-spy tuna viztracer line_profiler
+    pyinstrument snakeviz psutil tuna
     setuptools_scm watchfiles cachecontrol lockfile
 
     # Typing
@@ -51,7 +51,7 @@ ALL_PACKAGES=(
 
     # Misc
     tqdm colorcet retrying multipledispatch nh3
-    markdown markdown-it-py mdit-py-plugins linkify-it-py
+    markdown markdown-it-py mdit-py-plugins linkify-it-py panel-material-ui
 )
 
 create_environment() {
