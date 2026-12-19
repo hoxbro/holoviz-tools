@@ -10,17 +10,17 @@ repos:
       - id: check-json
       - id: detect-private-key
   - repo: https://github.com/crate-ci/typos
-    rev: bee27e3a4fd1ea2111cf90ab89cd076c870fce14 # frozen: v1.48.0
+    rev: 530a344fe896d73d3051f14d9985d10463c95fba # frozen: v1.53.0
     hooks:
       - id: typos
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: 745eface02aef23e168a8afb6b5737818efbea95 # frozen: v0.11.0.1
+    rev: 8dc88d495a00d8777322d609d3bbeb32fe16bfda # frozen: v0.12.0.1
     hooks:
       - id: shellcheck
         args: ["--exclude=SC1091,SC2181"]
         exclude: (zshrc|zsh)$
   - repo: https://github.com/hoxbro/prettier-pre-commit
-    rev: 542048186c045692b23a08adfbc3191ef44ca017 # frozen: v3.9.6
+    rev: 8f7f913f2aec0fe234e33cdfb67b223fb7b7926f # frozen: v3.10.3
     hooks:
       - id: prettier
         types_or:
@@ -40,11 +40,11 @@ repos:
             "indent_string=    ",
           ]
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 39d9ac5938dadb73df0564a45f163e25ff9fa6e2 # frozen: v0.16.1
+    rev: 580f4ecf88124e8226fb96231fe92f115d14b339 # frozen: v0.17.8
     hooks:
       - id: ruff-check
       - id: ruff-format
   - repo: https://github.com/hoxbro/ty-pre-commit
-    rev: 42751a8ea5d2f331fd8f6e2bc187335a2a41a55f # frozen: v0.0.65
+    rev: a2d5d2e53c2e65114119c5c0882ada1e8844b9d6 # frozen: v1.5.0
     hooks:
       - id: ty-check

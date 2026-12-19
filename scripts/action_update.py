@@ -34,7 +34,7 @@ console = Console()
 
 
 @cache
-def github_api(path: str) -> list | dict:
+def github_api(path: str) -> list | dict | None:
     url = f"https://api.github.com/{path}"
     with suppress(httpx.HTTPError):
         return (
